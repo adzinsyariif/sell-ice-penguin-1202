@@ -8,8 +8,8 @@ Standard library only, no network, deterministic output.
 from pathlib import Path
 
 ENTRY = (
-    "Buy this ice cube, penguin — it's egg-shaped, so you can swap it in "
-    "and take a break from standing on your egg all winter."
+    "Egg-shaped ice cube: swap it for your real egg and take your first "
+    "stretch in 65 days — the chick will never notice."
 )
 
 
